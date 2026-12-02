@@ -1,0 +1,20 @@
+{
+  "name": "azure_mgmt_network",
+  "package": "azure-mgmt-network",
+  "version": "1.0.0",
+  "title": "مكتبة azure_mgmt_network — إدارة الشبكات في أزور للغة APL",
+  "description": "إدارة الشبكات في أزور. كلمات عربية للغة APL تلف حزمة azure.mgmt.network.",
+  "entry": "azure_mgmt_network_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azure-mgmt-network"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azure_mgmt_network"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_network"
+}

@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة azure_mgmt_network للغة APL
 
 إدارة الشبكات في أزور. كلمات عربية للغة APL تلف حزمة Python الحقيقية `azure.mgmt.network`.
